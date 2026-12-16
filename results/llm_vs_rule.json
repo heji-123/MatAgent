@@ -1,0 +1,149 @@
+{
+  "rule": {
+    "n_tasks": 120,
+    "tool_call_success_rate": 1.0,
+    "task_completion_rate": 1.0,
+    "answer_accuracy": 0.9205,
+    "answer_correct": 81,
+    "answer_total": 88,
+    "top5_hit_rate": 0.6333,
+    "rag_recall_at_5": 1.0,
+    "avg_latency_ms": 1.957,
+    "p95_latency_ms": 11.151,
+    "by_category": {
+      "structure": {
+        "n": 5,
+        "tool_success": 5,
+        "answer_correct": 5,
+        "answer_n": 5
+      },
+      "lookup": {
+        "n": 30,
+        "tool_success": 30,
+        "answer_correct": 30,
+        "answer_n": 30
+      },
+      "prediction": {
+        "n": 47,
+        "tool_success": 47,
+        "answer_correct": 40,
+        "answer_n": 47
+      },
+      "ranking": {
+        "n": 12,
+        "tool_success": 12,
+        "answer_correct": 0,
+        "answer_n": 0
+      },
+      "rag": {
+        "n": 20,
+        "tool_success": 20,
+        "answer_correct": 0,
+        "answer_n": 0
+      },
+      "summary": {
+        "n": 6,
+        "tool_success": 6,
+        "answer_correct": 6,
+        "answer_n": 6
+      }
+    },
+    "model_metrics": {
+      "111": {
+        "n_train": 108,
+        "n_test": 27,
+        "r2": 0.1061,
+        "mae": 0.3458,
+        "rmse": 0.4449
+      },
+      "100": {
+        "n_train": 185,
+        "n_test": 47,
+        "r2": 0.3964,
+        "mae": 0.225,
+        "rmse": 0.3128
+      }
+    },
+    "eval_definitions": {
+      "tool_call_success": "expected tool selected and tool execution/validation succeeded",
+      "answer_accuracy": "structure/lookup/prediction/summary tasks that passed their tolerances",
+      "top5_hit_rate": "mean overlap between predicted top-5 and true top-5 over ranking tasks",
+      "rag_recall_at_5": "fraction of RAG queries whose expected document appears in top-5",
+      "prediction_tolerance_eV": 0.5
+    }
+  },
+  "llm": {
+    "n_tasks": 120,
+    "tool_call_success_rate": 1.0,
+    "task_completion_rate": 1.0,
+    "answer_accuracy": 0.9205,
+    "answer_correct": 81,
+    "answer_total": 88,
+    "top5_hit_rate": 0.6333,
+    "rag_recall_at_5": 1.0,
+    "avg_latency_ms": 652.948,
+    "p95_latency_ms": 1355.483,
+    "by_category": {
+      "structure": {
+        "n": 5,
+        "tool_success": 5,
+        "answer_correct": 5,
+        "answer_n": 5
+      },
+      "lookup": {
+        "n": 30,
+        "tool_success": 30,
+        "answer_correct": 30,
+        "answer_n": 30
+      },
+      "prediction": {
+        "n": 47,
+        "tool_success": 47,
+        "answer_correct": 40,
+        "answer_n": 47
+      },
+      "ranking": {
+        "n": 12,
+        "tool_success": 12,
+        "answer_correct": 0,
+        "answer_n": 0
+      },
+      "rag": {
+        "n": 20,
+        "tool_success": 20,
+        "answer_correct": 0,
+        "answer_n": 0
+      },
+      "summary": {
+        "n": 6,
+        "tool_success": 6,
+        "answer_correct": 6,
+        "answer_n": 6
+      }
+    },
+    "model_metrics": {
+      "111": {
+        "n_train": 108,
+        "n_test": 27,
+        "r2": 0.1061,
+        "mae": 0.3458,
+        "rmse": 0.4449
+      },
+      "100": {
+        "n_train": 185,
+        "n_test": 47,
+        "r2": 0.3964,
+        "mae": 0.225,
+        "rmse": 0.3128
+      }
+    },
+    "eval_definitions": {
+      "tool_call_success": "expected tool selected and tool execution/validation succeeded",
+      "answer_accuracy": "structure/lookup/prediction/summary tasks that passed their tolerances",
+      "top5_hit_rate": "mean overlap between predicted top-5 and true top-5 over ranking tasks",
+      "rag_recall_at_5": "fraction of RAG queries whose expected document appears in top-5",
+      "prediction_tolerance_eV": 0.5
+    }
+  },
+  "notes": "Both planners run the same 120 tasks. LLM results depend on the configured API key/model."
+}

@@ -1,0 +1,1410 @@
+[
+  {
+    "id": "structure_001",
+    "category": "structure",
+    "query": "读取 structures/Cu.cif，返回化学式、密度和原子数。",
+    "expected": {
+      "tool": "structure_info",
+      "formula": "Cu",
+      "density": 8.9345,
+      "n_sites": 4
+    }
+  },
+  {
+    "id": "structure_002",
+    "category": "structure",
+    "query": "读取 structures/Pt.cif，返回化学式、密度和原子数。",
+    "expected": {
+      "tool": "structure_info",
+      "formula": "Pt",
+      "density": 21.4459,
+      "n_sites": 4
+    }
+  },
+  {
+    "id": "structure_003",
+    "category": "structure",
+    "query": "读取 structures/Fe.cif，返回化学式、密度和原子数。",
+    "expected": {
+      "tool": "structure_info",
+      "formula": "Fe",
+      "density": 7.8783,
+      "n_sites": 2
+    }
+  },
+  {
+    "id": "structure_004",
+    "category": "structure",
+    "query": "读取 structures/NaCl.cif，返回化学式、密度和原子数。",
+    "expected": {
+      "tool": "structure_info",
+      "formula": "NaCl",
+      "density": 2.1637,
+      "n_sites": 8
+    }
+  },
+  {
+    "id": "structure_005",
+    "category": "structure",
+    "query": "读取 structures/Cu3Pt.cif，返回化学式、密度和原子数。",
+    "expected": {
+      "tool": "structure_info",
+      "formula": "Cu3Pt",
+      "density": 12.1459,
+      "n_sites": 4
+    }
+  },
+  {
+    "id": "lookup_111_005",
+    "category": "lookup",
+    "query": "请查询 mp-973983 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.278189
+    }
+  },
+  {
+    "id": "lookup_111_006",
+    "category": "lookup",
+    "query": "请查询 mp-1226718 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": 0.531477
+    }
+  },
+  {
+    "id": "lookup_111_007",
+    "category": "lookup",
+    "query": "请查询 mp-1183224 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": 0.431982
+    }
+  },
+  {
+    "id": "lookup_111_008",
+    "category": "lookup",
+    "query": "请查询 mp-865807 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.442337
+    }
+  },
+  {
+    "id": "lookup_111_009",
+    "category": "lookup",
+    "query": "请查询 mp-1187697 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.03524575
+    }
+  },
+  {
+    "id": "lookup_111_010",
+    "category": "lookup",
+    "query": "请查询 mp-1018149 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.424622
+    }
+  },
+  {
+    "id": "lookup_111_011",
+    "category": "lookup",
+    "query": "请查询 mp-1215257 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.260635
+    }
+  },
+  {
+    "id": "lookup_111_012",
+    "category": "lookup",
+    "query": "请查询 mp-1226933 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": 0.40009
+    }
+  },
+  {
+    "id": "lookup_111_013",
+    "category": "lookup",
+    "query": "请查询 mp-867779 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": 0.154865
+    }
+  },
+  {
+    "id": "lookup_111_014",
+    "category": "lookup",
+    "query": "请查询 mp-1215509 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.264415
+    }
+  },
+  {
+    "id": "lookup_111_015",
+    "category": "lookup",
+    "query": "请查询 mp-865490 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.646486
+    }
+  },
+  {
+    "id": "lookup_111_016",
+    "category": "lookup",
+    "query": "请查询 mp-971836 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.094563
+    }
+  },
+  {
+    "id": "lookup_111_017",
+    "category": "lookup",
+    "query": "请查询 mp-1755 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": 0.14608
+    }
+  },
+  {
+    "id": "lookup_111_018",
+    "category": "lookup",
+    "query": "请查询 mp-1105911 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.151342
+    }
+  },
+  {
+    "id": "lookup_111_019",
+    "category": "lookup",
+    "query": "请查询 mp-238 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -4.96031
+    }
+  },
+  {
+    "id": "lookup_100_020",
+    "category": "lookup",
+    "query": "请查询 mp-1027 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.511473
+    }
+  },
+  {
+    "id": "lookup_100_021",
+    "category": "lookup",
+    "query": "请查询 mp-1219533 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.565347
+    }
+  },
+  {
+    "id": "lookup_100_022",
+    "category": "lookup",
+    "query": "请查询 mp-11256 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.5585526666666667
+    }
+  },
+  {
+    "id": "lookup_100_023",
+    "category": "lookup",
+    "query": "请查询 mp-2157 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.274649
+    }
+  },
+  {
+    "id": "lookup_100_024",
+    "category": "lookup",
+    "query": "请查询 mp-865496 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.7907379999999999
+    }
+  },
+  {
+    "id": "lookup_100_025",
+    "category": "lookup",
+    "query": "请查询 mp-1187926 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.327312
+    }
+  },
+  {
+    "id": "lookup_100_026",
+    "category": "lookup",
+    "query": "请查询 mp-1079399 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.7084005
+    }
+  },
+  {
+    "id": "lookup_100_027",
+    "category": "lookup",
+    "query": "请查询 mp-214 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.508937
+    }
+  },
+  {
+    "id": "lookup_100_028",
+    "category": "lookup",
+    "query": "请查询 mp-1187195 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.315739
+    }
+  },
+  {
+    "id": "lookup_100_029",
+    "category": "lookup",
+    "query": "请查询 mp-867792 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.509482
+    }
+  },
+  {
+    "id": "lookup_100_030",
+    "category": "lookup",
+    "query": "请查询 mp-11546 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.0564798
+    }
+  },
+  {
+    "id": "lookup_100_031",
+    "category": "lookup",
+    "query": "请查询 mp-1649 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": 0.932338
+    }
+  },
+  {
+    "id": "lookup_100_032",
+    "category": "lookup",
+    "query": "请查询 mp-1018054 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": 0.0292371
+    }
+  },
+  {
+    "id": "lookup_100_033",
+    "category": "lookup",
+    "query": "请查询 mp-1963 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": -0.520347
+    }
+  },
+  {
+    "id": "lookup_100_034",
+    "category": "lookup",
+    "query": "请查询 mp-862256 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "lookup_adsorption",
+      "energy": 0.185667
+    }
+  },
+  {
+    "id": "predict_111_035",
+    "category": "prediction",
+    "query": "请预测 mp-862911 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.636672
+    }
+  },
+  {
+    "id": "predict_111_036",
+    "category": "prediction",
+    "query": "请预测 mp-1235 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.285029
+    }
+  },
+  {
+    "id": "predict_111_037",
+    "category": "prediction",
+    "query": "请预测 mp-865385 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.240923
+    }
+  },
+  {
+    "id": "predict_111_038",
+    "category": "prediction",
+    "query": "请预测 mp-1120 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.370082
+    }
+  },
+  {
+    "id": "predict_111_039",
+    "category": "prediction",
+    "query": "请预测 mp-1187698 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.156455
+    }
+  },
+  {
+    "id": "predict_111_040",
+    "category": "prediction",
+    "query": "请预测 mp-1225751 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.144684
+    }
+  },
+  {
+    "id": "predict_111_041",
+    "category": "prediction",
+    "query": "请预测 mp-1027 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.469058
+    }
+  },
+  {
+    "id": "predict_111_042",
+    "category": "prediction",
+    "query": "请预测 mp-865569 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.1718265
+    }
+  },
+  {
+    "id": "predict_111_043",
+    "category": "prediction",
+    "query": "请预测 mp-971827 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.91797
+    }
+  },
+  {
+    "id": "predict_111_044",
+    "category": "prediction",
+    "query": "请预测 mp-972241 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.360599
+    }
+  },
+  {
+    "id": "predict_111_045",
+    "category": "prediction",
+    "query": "请预测 mp-1187800 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.10517
+    }
+  },
+  {
+    "id": "predict_111_046",
+    "category": "prediction",
+    "query": "请预测 mp-1187512 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.529785
+    }
+  },
+  {
+    "id": "predict_111_047",
+    "category": "prediction",
+    "query": "请预测 mp-1183209 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.484977
+    }
+  },
+  {
+    "id": "predict_111_048",
+    "category": "prediction",
+    "query": "请预测 mp-863750 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.26801
+    }
+  },
+  {
+    "id": "predict_111_049",
+    "category": "prediction",
+    "query": "请预测 mp-866121 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.356316
+    }
+  },
+  {
+    "id": "predict_111_050",
+    "category": "prediction",
+    "query": "请预测 mp-1183635 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.382088
+    }
+  },
+  {
+    "id": "predict_111_051",
+    "category": "prediction",
+    "query": "请预测 mp-1215497 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.637945
+    }
+  },
+  {
+    "id": "predict_111_052",
+    "category": "prediction",
+    "query": "请预测 mp-1017531 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.0917251
+    }
+  },
+  {
+    "id": "predict_111_053",
+    "category": "prediction",
+    "query": "请预测 mp-2540 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.493224
+    }
+  },
+  {
+    "id": "predict_111_054",
+    "category": "prediction",
+    "query": "请预测 mp-2363 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.687367
+    }
+  },
+  {
+    "id": "predict_111_055",
+    "category": "prediction",
+    "query": "请预测 mp-2626 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.324659
+    }
+  },
+  {
+    "id": "predict_111_056",
+    "category": "prediction",
+    "query": "请预测 mp-1183137 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.327414
+    }
+  },
+  {
+    "id": "predict_111_057",
+    "category": "prediction",
+    "query": "请预测 mp-1105040 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.998204
+    }
+  },
+  {
+    "id": "predict_111_058",
+    "category": "prediction",
+    "query": "请预测 mp-1105911 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.151342
+    }
+  },
+  {
+    "id": "predict_111_059",
+    "category": "prediction",
+    "query": "请预测 mp-1018129 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.219264
+    }
+  },
+  {
+    "id": "predict_111_060",
+    "category": "prediction",
+    "query": "请预测 mp-865591 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.430956
+    }
+  },
+  {
+    "id": "predict_111_061",
+    "category": "prediction",
+    "query": "请预测 mp-1188029 在 (111) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -1.01286
+    }
+  },
+  {
+    "id": "predict_100_062",
+    "category": "prediction",
+    "query": "请预测 mp-1216439 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.728997
+    }
+  },
+  {
+    "id": "predict_100_063",
+    "category": "prediction",
+    "query": "请预测 mp-12778 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.583093
+    }
+  },
+  {
+    "id": "predict_100_064",
+    "category": "prediction",
+    "query": "请预测 mp-865165 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.59909
+    }
+  },
+  {
+    "id": "predict_100_065",
+    "category": "prediction",
+    "query": "请预测 mp-1079399 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.7084005
+    }
+  },
+  {
+    "id": "predict_100_066",
+    "category": "prediction",
+    "query": "请预测 mp-2449 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.5164305
+    }
+  },
+  {
+    "id": "predict_100_067",
+    "category": "prediction",
+    "query": "请预测 mp-862258 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.0711089
+    }
+  },
+  {
+    "id": "predict_100_068",
+    "category": "prediction",
+    "query": "请预测 mp-1221413 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.871613
+    }
+  },
+  {
+    "id": "predict_100_069",
+    "category": "prediction",
+    "query": "请预测 mp-1401 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.315353
+    }
+  },
+  {
+    "id": "predict_100_070",
+    "category": "prediction",
+    "query": "请预测 mp-1139 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.700859
+    }
+  },
+  {
+    "id": "predict_100_071",
+    "category": "prediction",
+    "query": "请预测 mp-974326 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.516078
+    }
+  },
+  {
+    "id": "predict_100_072",
+    "category": "prediction",
+    "query": "请预测 mp-922 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.224975
+    }
+  },
+  {
+    "id": "predict_100_073",
+    "category": "prediction",
+    "query": "请预测 mp-1219920 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.167912
+    }
+  },
+  {
+    "id": "predict_100_074",
+    "category": "prediction",
+    "query": "请预测 mp-30835 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.0940147
+    }
+  },
+  {
+    "id": "predict_100_075",
+    "category": "prediction",
+    "query": "请预测 mp-1202791 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.0187205
+    }
+  },
+  {
+    "id": "predict_100_076",
+    "category": "prediction",
+    "query": "请预测 mp-1718 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.206302
+    }
+  },
+  {
+    "id": "predict_100_077",
+    "category": "prediction",
+    "query": "请预测 mp-862375 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.316065
+    }
+  },
+  {
+    "id": "predict_100_078",
+    "category": "prediction",
+    "query": "请预测 mp-865520 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.132443
+    }
+  },
+  {
+    "id": "predict_100_079",
+    "category": "prediction",
+    "query": "请预测 mp-1649 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": 0.932338
+    }
+  },
+  {
+    "id": "predict_100_080",
+    "category": "prediction",
+    "query": "请预测 mp-30619 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.523857
+    }
+  },
+  {
+    "id": "predict_100_081",
+    "category": "prediction",
+    "query": "请预测 mp-568186 在 (100) 晶面的 H 吸附能。",
+    "expected": {
+      "tool": "predict_adsorption",
+      "energy": -0.557245
+    }
+  },
+  {
+    "id": "ranking_111_00",
+    "category": "ranking",
+    "query": "在候选列表 [mp-865385, mp-1183209, mp-1120, mp-1187512, mp-1105911, mp-2363, mp-971827, mp-1235, mp-866121, mp-1017531, mp-1018129, mp-865591, mp-1183137, mp-2626, mp-1187698] 中，按 (111) 晶面预测吸附能从低到高排序，返回 Top-5 的 mp-id。",
+    "expected": {
+      "tool": "rank_candidates",
+      "top5": [
+        "mp-2363",
+        "mp-1183209",
+        "mp-865591",
+        "mp-1120",
+        "mp-866121"
+      ]
+    },
+    "meta": {
+      "candidates": [
+        "mp-865385",
+        "mp-1183209",
+        "mp-1120",
+        "mp-1187512",
+        "mp-1105911",
+        "mp-2363",
+        "mp-971827",
+        "mp-1235",
+        "mp-866121",
+        "mp-1017531",
+        "mp-1018129",
+        "mp-865591",
+        "mp-1183137",
+        "mp-2626",
+        "mp-1187698"
+      ],
+      "plane": "111"
+    }
+  },
+  {
+    "id": "ranking_111_01",
+    "category": "ranking",
+    "query": "在候选列表 [mp-1188029, mp-2626, mp-2363, mp-1187512, mp-2540, mp-1027, mp-865385, mp-1235, mp-865569, mp-972241, mp-865591, mp-1105040, mp-863750, mp-1018129, mp-1183137] 中，按 (111) 晶面预测吸附能从低到高排序，返回 Top-5 的 mp-id。",
+    "expected": {
+      "tool": "rank_candidates",
+      "top5": [
+        "mp-1188029",
+        "mp-1105040",
+        "mp-2363",
+        "mp-1027",
+        "mp-865591"
+      ]
+    },
+    "meta": {
+      "candidates": [
+        "mp-1188029",
+        "mp-2626",
+        "mp-2363",
+        "mp-1187512",
+        "mp-2540",
+        "mp-1027",
+        "mp-865385",
+        "mp-1235",
+        "mp-865569",
+        "mp-972241",
+        "mp-865591",
+        "mp-1105040",
+        "mp-863750",
+        "mp-1018129",
+        "mp-1183137"
+      ],
+      "plane": "111"
+    }
+  },
+  {
+    "id": "ranking_111_02",
+    "category": "ranking",
+    "query": "在候选列表 [mp-971827, mp-866121, mp-2626, mp-1187512, mp-1225751, mp-1105911, mp-1183137, mp-1027, mp-1188029, mp-865385, mp-1105040, mp-865569, mp-1017531, mp-1183635, mp-2363] 中，按 (111) 晶面预测吸附能从低到高排序，返回 Top-5 的 mp-id。",
+    "expected": {
+      "tool": "rank_candidates",
+      "top5": [
+        "mp-1188029",
+        "mp-1105040",
+        "mp-2363",
+        "mp-1027",
+        "mp-866121"
+      ]
+    },
+    "meta": {
+      "candidates": [
+        "mp-971827",
+        "mp-866121",
+        "mp-2626",
+        "mp-1187512",
+        "mp-1225751",
+        "mp-1105911",
+        "mp-1183137",
+        "mp-1027",
+        "mp-1188029",
+        "mp-865385",
+        "mp-1105040",
+        "mp-865569",
+        "mp-1017531",
+        "mp-1183635",
+        "mp-2363"
+      ],
+      "plane": "111"
+    }
+  },
+  {
+    "id": "ranking_111_03",
+    "category": "ranking",
+    "query": "在候选列表 [mp-971827, mp-2626, mp-1105040, mp-1017531, mp-865569, mp-1183137, mp-1187800, mp-1235, mp-1018129, mp-2363, mp-865591, mp-1183209, mp-1187698, mp-1105911, mp-1120] 中，按 (111) 晶面预测吸附能从低到高排序，返回 Top-5 的 mp-id。",
+    "expected": {
+      "tool": "rank_candidates",
+      "top5": [
+        "mp-1105040",
+        "mp-2363",
+        "mp-1183209",
+        "mp-865591",
+        "mp-1120"
+      ]
+    },
+    "meta": {
+      "candidates": [
+        "mp-971827",
+        "mp-2626",
+        "mp-1105040",
+        "mp-1017531",
+        "mp-865569",
+        "mp-1183137",
+        "mp-1187800",
+        "mp-1235",
+        "mp-1018129",
+        "mp-2363",
+        "mp-865591",
+        "mp-1183209",
+        "mp-1187698",
+        "mp-1105911",
+        "mp-1120"
+      ],
+      "plane": "111"
+    }
+  },
+  {
+    "id": "ranking_111_04",
+    "category": "ranking",
+    "query": "在候选列表 [mp-2540, mp-1105040, mp-1187800, mp-1027, mp-2626, mp-1183635, mp-1183209, mp-866121, mp-1187698, mp-971827, mp-1188029, mp-865569, mp-1187512, mp-1017531, mp-863750] 中，按 (111) 晶面预测吸附能从低到高排序，返回 Top-5 的 mp-id。",
+    "expected": {
+      "tool": "rank_candidates",
+      "top5": [
+        "mp-1188029",
+        "mp-1105040",
+        "mp-1183209",
+        "mp-1027",
+        "mp-866121"
+      ]
+    },
+    "meta": {
+      "candidates": [
+        "mp-2540",
+        "mp-1105040",
+        "mp-1187800",
+        "mp-1027",
+        "mp-2626",
+        "mp-1183635",
+        "mp-1183209",
+        "mp-866121",
+        "mp-1187698",
+        "mp-971827",
+        "mp-1188029",
+        "mp-865569",
+        "mp-1187512",
+        "mp-1017531",
+        "mp-863750"
+      ],
+      "plane": "111"
+    }
+  },
+  {
+    "id": "ranking_111_05",
+    "category": "ranking",
+    "query": "在候选列表 [mp-971827, mp-1105911, mp-2540, mp-863750, mp-1018129, mp-1183209, mp-1187512, mp-865569, mp-1187698, mp-1215497, mp-1183635, mp-865385, mp-1183137, mp-862911, mp-1235] 中，按 (111) 晶面预测吸附能从低到高排序，返回 Top-5 的 mp-id。",
+    "expected": {
+      "tool": "rank_candidates",
+      "top5": [
+        "mp-862911",
+        "mp-1183209",
+        "mp-1235",
+        "mp-865385",
+        "mp-1018129"
+      ]
+    },
+    "meta": {
+      "candidates": [
+        "mp-971827",
+        "mp-1105911",
+        "mp-2540",
+        "mp-863750",
+        "mp-1018129",
+        "mp-1183209",
+        "mp-1187512",
+        "mp-865569",
+        "mp-1187698",
+        "mp-1215497",
+        "mp-1183635",
+        "mp-865385",
+        "mp-1183137",
+        "mp-862911",
+        "mp-1235"
+      ],
+      "plane": "111"
+    }
+  },
+  {
+    "id": "ranking_100_00",
+    "category": "ranking",
+    "query": "在候选列表 [mp-1718, mp-1215796, mp-922, mp-1187703, mp-1219920, mp-1202791, mp-10596, mp-1649, mp-2349, mp-1206819, mp-1184560, mp-2403, mp-974326, mp-865496, mp-1139] 中，按 (100) 晶面预测吸附能从低到高排序，返回 Top-5 的 mp-id。",
+    "expected": {
+      "tool": "rank_candidates",
+      "top5": [
+        "mp-1187703",
+        "mp-865496",
+        "mp-1139",
+        "mp-1215796",
+        "mp-974326"
+      ]
+    },
+    "meta": {
+      "candidates": [
+        "mp-1718",
+        "mp-1215796",
+        "mp-922",
+        "mp-1187703",
+        "mp-1219920",
+        "mp-1202791",
+        "mp-10596",
+        "mp-1649",
+        "mp-2349",
+        "mp-1206819",
+        "mp-1184560",
+        "mp-2403",
+        "mp-974326",
+        "mp-865496",
+        "mp-1139"
+      ],
+      "plane": "100"
+    }
+  },
+  {
+    "id": "ranking_100_01",
+    "category": "ranking",
+    "query": "在候选列表 [mp-865165, mp-30835, mp-865496, mp-981377, mp-1219920, mp-922, mp-1206819, mp-974326, mp-2403, mp-1400, mp-1079796, mp-1401, mp-1105911, mp-863720, mp-1755] 中，按 (100) 晶面预测吸附能从低到高排序，返回 Top-5 的 mp-id。",
+    "expected": {
+      "tool": "rank_candidates",
+      "top5": [
+        "mp-865496",
+        "mp-865165",
+        "mp-1400",
+        "mp-974326",
+        "mp-981377"
+      ]
+    },
+    "meta": {
+      "candidates": [
+        "mp-865165",
+        "mp-30835",
+        "mp-865496",
+        "mp-981377",
+        "mp-1219920",
+        "mp-922",
+        "mp-1206819",
+        "mp-974326",
+        "mp-2403",
+        "mp-1400",
+        "mp-1079796",
+        "mp-1401",
+        "mp-1105911",
+        "mp-863720",
+        "mp-1755"
+      ],
+      "plane": "100"
+    }
+  },
+  {
+    "id": "ranking_100_02",
+    "category": "ranking",
+    "query": "在候选列表 [mp-1202791, mp-1216439, mp-1718, mp-862589, mp-922, mp-1079399, mp-1184560, mp-974326, mp-2674, mp-1251, mp-1186952, mp-1187243, mp-865496, mp-1187703, mp-863720] 中，按 (100) 晶面预测吸附能从低到高排序，返回 Top-5 的 mp-id。",
+    "expected": {
+      "tool": "rank_candidates",
+      "top5": [
+        "mp-1187703",
+        "mp-865496",
+        "mp-1251",
+        "mp-1216439",
+        "mp-1079399"
+      ]
+    },
+    "meta": {
+      "candidates": [
+        "mp-1202791",
+        "mp-1216439",
+        "mp-1718",
+        "mp-862589",
+        "mp-922",
+        "mp-1079399",
+        "mp-1184560",
+        "mp-974326",
+        "mp-2674",
+        "mp-1251",
+        "mp-1186952",
+        "mp-1187243",
+        "mp-865496",
+        "mp-1187703",
+        "mp-863720"
+      ],
+      "plane": "100"
+    }
+  },
+  {
+    "id": "ranking_100_03",
+    "category": "ranking",
+    "query": "在候选列表 [mp-2157, mp-568186, mp-2674, mp-30619, mp-865525, mp-2339, mp-1186952, mp-10596, mp-1079399, mp-2808, mp-1401, mp-865520, mp-922, mp-2403, mp-1219920] 中，按 (100) 晶面预测吸附能从低到高排序，返回 Top-5 的 mp-id。",
+    "expected": {
+      "tool": "rank_candidates",
+      "top5": [
+        "mp-2808",
+        "mp-1079399",
+        "mp-2674",
+        "mp-568186",
+        "mp-30619"
+      ]
+    },
+    "meta": {
+      "candidates": [
+        "mp-2157",
+        "mp-568186",
+        "mp-2674",
+        "mp-30619",
+        "mp-865525",
+        "mp-2339",
+        "mp-1186952",
+        "mp-10596",
+        "mp-1079399",
+        "mp-2808",
+        "mp-1401",
+        "mp-865520",
+        "mp-922",
+        "mp-2403",
+        "mp-1219920"
+      ],
+      "plane": "100"
+    }
+  },
+  {
+    "id": "ranking_100_04",
+    "category": "ranking",
+    "query": "在候选列表 [mp-862375, mp-1079399, mp-12798, mp-1216439, mp-863720, mp-1079776, mp-862589, mp-1221413, mp-1184560, mp-2349, mp-865496, mp-2157, mp-862258, mp-10596, mp-30835] 中，按 (100) 晶面预测吸附能从低到高排序，返回 Top-5 的 mp-id。",
+    "expected": {
+      "tool": "rank_candidates",
+      "top5": [
+        "mp-1221413",
+        "mp-865496",
+        "mp-1216439",
+        "mp-1079399",
+        "mp-1079776"
+      ]
+    },
+    "meta": {
+      "candidates": [
+        "mp-862375",
+        "mp-1079399",
+        "mp-12798",
+        "mp-1216439",
+        "mp-863720",
+        "mp-1079776",
+        "mp-862589",
+        "mp-1221413",
+        "mp-1184560",
+        "mp-2349",
+        "mp-865496",
+        "mp-2157",
+        "mp-862258",
+        "mp-10596",
+        "mp-30835"
+      ],
+      "plane": "100"
+    }
+  },
+  {
+    "id": "ranking_100_05",
+    "category": "ranking",
+    "query": "在候选列表 [mp-1187243, mp-1401, mp-1755, mp-862258, mp-12778, mp-1187703, mp-974326, mp-10596, mp-568186, mp-865165, mp-2349, mp-1018054, mp-30835, mp-30619, mp-1400] 中，按 (100) 晶面预测吸附能从低到高排序，返回 Top-5 的 mp-id。",
+    "expected": {
+      "tool": "rank_candidates",
+      "top5": [
+        "mp-1187703",
+        "mp-1187243",
+        "mp-865165",
+        "mp-12778",
+        "mp-568186"
+      ]
+    },
+    "meta": {
+      "candidates": [
+        "mp-1187243",
+        "mp-1401",
+        "mp-1755",
+        "mp-862258",
+        "mp-12778",
+        "mp-1187703",
+        "mp-974326",
+        "mp-10596",
+        "mp-568186",
+        "mp-865165",
+        "mp-2349",
+        "mp-1018054",
+        "mp-30835",
+        "mp-30619",
+        "mp-1400"
+      ],
+      "plane": "100"
+    }
+  },
+  {
+    "id": "rag_094",
+    "category": "rag",
+    "query": "如何计算 d 带中心，它和吸附强弱有什么关系？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "d_band_center"
+    }
+  },
+  {
+    "id": "rag_095",
+    "category": "rag",
+    "query": "为什么 HER 活性通常用 ΔG_H* 接近 0 来描述？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "her_volcano"
+    }
+  },
+  {
+    "id": "rag_096",
+    "category": "rag",
+    "query": "H 吸附能的单位和符号约定是什么？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "adsorption_energy"
+    }
+  },
+  {
+    "id": "rag_097",
+    "category": "rag",
+    "query": "Materials Project 的 mp-id 有什么用途？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "materials_project"
+    }
+  },
+  {
+    "id": "rag_098",
+    "category": "rag",
+    "query": "pymatgen 如何读取 CIF、计算密度和获取空间群？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "pymatgen_structure"
+    }
+  },
+  {
+    "id": "rag_099",
+    "category": "rag",
+    "query": "ASE 中构建 slab 的常见流程是什么？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "ase_workflow"
+    }
+  },
+  {
+    "id": "rag_100",
+    "category": "rag",
+    "query": "FAIRChem UMA 在 OC20 上训练后能做什么？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "fairchem_uma"
+    }
+  },
+  {
+    "id": "rag_101",
+    "category": "rag",
+    "query": "COMSOL 如何耦合电流分布、稀物质传递和表面反应？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "comsol_multiphysics"
+    }
+  },
+  {
+    "id": "rag_102",
+    "category": "rag",
+    "query": "SI-SECM 项目中的 2,075 条波形如何划分数据？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "si_secm"
+    }
+  },
+  {
+    "id": "rag_103",
+    "category": "rag",
+    "query": "MatAgent 的 Planner、Executor、Validator 分别负责什么？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "matagent_architecture"
+    }
+  },
+  {
+    "id": "rag_104",
+    "category": "rag",
+    "query": "RAG 的 Recall@5 如何定义？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "rag_evaluation"
+    }
+  },
+  {
+    "id": "rag_105",
+    "category": "rag",
+    "query": "工具调用成功率和结果正确率分别衡量什么？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "agent_evaluation"
+    }
+  },
+  {
+    "id": "rag_106",
+    "category": "rag",
+    "query": "高熵合金项目里 373 条标签是什么？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "high_entropy_screening"
+    }
+  },
+  {
+    "id": "rag_107",
+    "category": "rag",
+    "query": "为什么要按 mp-id 划分训练集和测试集？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "splits_leakage"
+    }
+  },
+  {
+    "id": "rag_108",
+    "category": "rag",
+    "query": "小样本回归如何给出预测不确定性？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "uncertainty"
+    }
+  },
+  {
+    "id": "rag_109",
+    "category": "rag",
+    "query": "材料数据的字段和单位如何统一？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "data_workflow"
+    }
+  },
+  {
+    "id": "rag_110",
+    "category": "rag",
+    "query": "Tool Schema 和 Validator 的作用是什么？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "tool_schema"
+    }
+  },
+  {
+    "id": "rag_111",
+    "category": "rag",
+    "query": "Top-5 候选排序指标如何计算？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "ranking_evaluation"
+    }
+  },
+  {
+    "id": "rag_112",
+    "category": "rag",
+    "query": "项目里的 24 条实验波形为什么需要 1D-CNN？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "si_secm"
+    }
+  },
+  {
+    "id": "rag_113",
+    "category": "rag",
+    "query": "ChromaDB 在 RAG 中如何保存文档向量？",
+    "expected": {
+      "tool": "rag_search",
+      "doc": "rag_evaluation"
+    }
+  },
+  {
+    "id": "summary_111_count",
+    "category": "summary",
+    "query": "请统计 (111) 晶面吸附能数据的样本数。",
+    "expected": {
+      "tool": "summary_stats",
+      "metric": "count",
+      "value": 139
+    }
+  },
+  {
+    "id": "summary_111_mean",
+    "category": "summary",
+    "query": "请统计 (111) 晶面吸附能数据的平均吸附能。",
+    "expected": {
+      "tool": "summary_stats",
+      "metric": "mean",
+      "value": -0.3247
+    }
+  },
+  {
+    "id": "summary_111_max",
+    "category": "summary",
+    "query": "请统计 (111) 晶面吸附能数据的最大吸附能。",
+    "expected": {
+      "tool": "summary_stats",
+      "metric": "max",
+      "value": 0.918
+    }
+  },
+  {
+    "id": "summary_100_count",
+    "category": "summary",
+    "query": "请统计 (100) 晶面吸附能数据的样本数。",
+    "expected": {
+      "tool": "summary_stats",
+      "metric": "count",
+      "value": 237
+    }
+  },
+  {
+    "id": "summary_100_mean",
+    "category": "summary",
+    "query": "请统计 (100) 晶面吸附能数据的平均吸附能。",
+    "expected": {
+      "tool": "summary_stats",
+      "metric": "mean",
+      "value": -0.3382
+    }
+  },
+  {
+    "id": "summary_100_max",
+    "category": "summary",
+    "query": "请统计 (100) 晶面吸附能数据的最大吸附能。",
+    "expected": {
+      "tool": "summary_stats",
+      "metric": "max",
+      "value": 1.2022
+    }
+  }
+]

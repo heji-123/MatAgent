@@ -1,0 +1,19 @@
+{"id": "d_band_center", "title": "d 带中心与吸附", "text": "d 带中心是过渡金属表面 d 态电子结构的一阶矩，通常相对于费米能级计算。Hammer–Nørskov 模型认为吸附质与表面 d 带的耦合强弱与 d 带中心相对费米能级的位置有关。d 带中心越高，反键态被推到费米能级以上的比例越大，吸附往往越强。"}
+{"id": "her_volcano", "title": "HER 火山关系", "text": "析氢反应 HER 的活性常用氢吸附自由能 ΔG_H* 描述。ΔG_H* 接近 0 时，氢中间体既不过强也不过弱地吸附，交换电流密度趋向火山曲线顶部。HER 活性还会受到动力学、pH、传质、催化剂稳定性和活性位点数量的影响。"}
+{"id": "adsorption_energy", "title": "氢吸附能的定义", "text": "在电催化表面模型中，H* 吸附能通常以相对参考态的能量差计算，单位为 eV。本项目的 (111) 和 (100) 晶面数据把 *H 吸附能作为 HER 活性的代理指标。能量越低表示 H 与表面结合越强，但过强会阻碍后续脱附过程。"}
+{"id": "materials_project", "title": "Materials Project 与 OC20", "text": "Materials Project 用 mp-id 唯一标识材料结构，提供化学式、晶体结构、空间群、形成能、带隙等计算数据。Open Catalyst Project OC20 是面向催化吸附的公开数据集，本项目使用 Materials Project / OC20 的吸附能子集来构建数据集。"}
+{"id": "pymatgen_structure", "title": "pymatgen 结构处理", "text": "pymatgen 可以用 Structure.from_file 读取 CIF，使用 composition.reduced_formula 获取约化化学式，用 structure.density 计算密度，用 lattice.a/b/c/alpha/beta/gamma 获取晶格参数，并用 SpacegroupAnalyzer 判断空间群。"}
+{"id": "ase_workflow", "title": "ASE 工作流", "text": "ASE 的 Atoms 对象可以读写 CIF 和 XYZ 结构，并连接各类 calculator。构建 slab 时通常先优化体相晶格，再切表面、设置真空层，然后用 BFGS 或 LBFGS 做结构弛豫。计算吸附能时需要统一能量参考态并记录收敛判据。"}
+{"id": "fairchem_uma", "title": "FAIRChem UMA 势能模型", "text": "FAIRChem 的 UMA 是面向 Open Catalyst 的机器学习势能模型，输入原子结构并输出能量与力。UMA 可以配合 ASE calculator 做吸附位点枚举、结构弛豫和高通量能量计算，适合在 DFT 之外做快速候选筛选。"}
+{"id": "comsol_multiphysics", "title": "COMSOL 多物理场建模", "text": "COMSOL 可以把电流分布、稀物质传递和表面反应耦合在同一个瞬态模型中。建模时要检查几何简化、网格收敛性、边界条件、求解器设置和材料参数单位。拉丁超立方采样常用于参数化生成训练数据；实验域和仿真域的分布差异需要单独校准。"}
+{"id": "si_secm", "title": "SI-SECM 电化学波形项目", "text": "本项目使用 COMSOL 瞬态模型生成 2,075 条带标签电化学波形，统一为 501 点，按 1,453/311/311 划分训练/验证/测试。模型是振幅/形状双通道 1D-CNN，并对比线性回归与 RBF-SVR；24 条实验波形用 AdaBN 与四折 Huber 校准。"}
+{"id": "matagent_architecture", "title": "MatAgent 架构", "text": "MatAgent 把材料研究问题建模成工具编排任务：Planner 拆分目标，Tool Retriever 选择结构解析、数据查询、性质预测、候选排序或文档检索工具，Executor 执行，Validator 检查单位、边界和结果一致性，Reporter 汇总候选与实验建议。"}
+{"id": "rag_evaluation", "title": "RAG Recall@5", "text": "本项目的 RAG 用 ChromaDB 保存文档向量，使用 TF-IDF 向量在离线环境下检索。Recall@5 是测试集中期望文档出现在返回前 5 条结果中的比例。这是一种检索指标，不等同于生成答案的准确性。"}
+{"id": "agent_evaluation", "title": "Agent 工具评测", "text": "MatAgent 的评测集把任务分为结构解析、数据查询、性质预测、候选排序、文档检索和统计汇总。工具调用成功率衡量 Agent 是否选对工具并成功执行；结果正确率衡量答案是否满足容差；Top-5 指标衡量排序结果与真实标签的重合度；任务完成率衡量是否返回有效结果。"}
+{"id": "high_entropy_screening", "title": "高熵合金筛选项目", "text": "该项目的合金数据包含 3,559 条材料索引和 373 条 *H 吸附能记录，使用 d 带中心、d 带宽度和晶面间距构造特征，并用 Ridge/Leave-One-Out 等方法做小样本回归。当前 MatAgent 的 111/100 晶面数据来自这份本地数据集。"}
+{"id": "splits_leakage", "title": "训练集与测试集", "text": "材料机器学习要避免同一材料的不同构型、不同晶面或同一来源的重复记录同时进入训练和测试。本项目按 mp-id 做确定性 80/20 划分，评估时只使用测试集 mp-id 的已知标签。预测工具只在训练集上拟合，测试集标签只用于评分。"}
+{"id": "uncertainty", "title": "模型不确定性与校准", "text": "小样本材料回归需要报告误差分布、残差和适用范围。Gaussian Process 可以通过核函数给出预测方差；Ridge 没有天然的不确定性估计，通常需要交叉验证、残差分析或 bootstrap 来给出置信区间。"}
+{"id": "data_workflow", "title": "材料数据管线", "text": "本项目的数据管线把原始 CSV 转成统一字段：mp_id、d_band_width、d_band_center、d_spacing、energy。读取数据后会去重、删除缺失值、检查能量单位（eV）和晶面间距单位（Å）。所有随机操作都有固定 seed，方便复现。"}
+{"id": "tool_schema", "title": "Tool Schema 与校验", "text": "MatAgent 的每个工具都有输入字段和返回结构。Planner 输出工具名与参数，Executor 调用工具，Validator 检查返回是否包含必需字段、能量是否在合理范围、排序长度是否正确。参数错误或工具超时可重试或转为人工审核。"}
+{"id": "ranking_evaluation", "title": "Top-5 候选排序", "text": "候选排序任务给定一组 mp-id 和一个晶面，要求按预测吸附能从低到高返回 Top-5。本项目的 Top-5 指标是预测 Top-5 与真实 Top-5 的集合重合比例（对 5 取平均），同时记录每个任务的候选数量，避免把 Top-5 解释成 Top-1 命中。"}
+{"id": "chd_project", "title": "CHD 电化学界面项目", "text": "SI-SECM 项目来源于电化学界面瞬态波形研究，核心是表面位点密度的定量分析。实验数据只有 24 条，模型需要从大量仿真波形迁移，并用 AdaBN 和四折 Huber 做域适配。"}
