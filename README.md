@@ -76,6 +76,45 @@ python scripts/compare_planners.py
 | Rule-based | **100%** | **92.05%** | **63.33%** | **100%** | 约 2 ms |
 | LLM (DeepSeek) | **100%** | **92.05%** | **63.33%** | **100%** | 约 653 ms |
 
+## MCP Server
+
+MatAgent 提供 stdio MCP server，支持 `tools/list` 和 `tools/call`，把 6 类材料工具封装给支持 MCP 的客户端：
+
+```text
+structure_info       CIF 解析、化学式、密度、晶格、空间群
+lookup_adsorption    查询已知吸附能
+predict_adsorption   Ridge 代理模型预测
+rank_candidates      候选合金排序
+summary_stats        数据集统计
+rag_search           ChromaDB RAG 检索
+```
+
+启动方式：
+
+```bash
+python -m matagent.mcp_server
+```
+
+客户端配置示例：
+
+```json
+{
+  "mcpServers": {
+    "matagent": {
+      "command": "python",
+      "args": ["-m", "matagent.mcp_server"],
+      "cwd": "/path/to/MatAgent"
+    }
+  }
+}
+```
+
+运行：
+
+```bash
+python -m pytest -q
+```
+
 ## 数据
 
 数据来自高熵合金 HER 项目，包含 (111)/(100) 晶面吸附能及 d 带相关特征：
